@@ -10,18 +10,26 @@
 choose the jvm.
 
 ## Find
-`find Service`
+
 
 This command is used to find loaded classes in jvm.
 
-And then find instances of a class by the class name.
+And then find instances of a class in the heap by the class name.
+
+`find Service`
 
 ![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012affac0374289.jpg)
 
+Find loaded classes like 'Service'
+
 ![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012aff916943541.jpg)
 
+`find com.chenjw.knife.server.test.impl.ApplyServiceImpl`
+=
+`find 15`
 
-find Service by
+Find instances of class 'com.chenjw.knife.server.test.impl.ApplyServiceImpl' 
+
 
 
 
