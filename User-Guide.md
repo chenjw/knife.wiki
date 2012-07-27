@@ -3,15 +3,25 @@
 2. tar -zxvf knife-XXX.tar.gz
 3. sh knife.sh
 
-## attach to local jvm
+## Attach to local jvm
 
-![attach](http://farm8.staticflickr.com/7121/7649154188_bb35768530_z.jpg)
+![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012aff83dee0797.jpg)
 
 choose the jvm.
 
-## find
-
+## Find
 `find Service`
+
+This command is used to find loaded classes in jvm.
+
+And then find instances of a class by the class name.
+
+![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012affac0374289.jpg)
+
+![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012aff916943541.jpg)
+
+
+find Service by
 
 
 
