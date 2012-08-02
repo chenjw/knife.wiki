@@ -99,4 +99,22 @@ Change field value.
 
 ## invoke
 
+This command is used to invoke a method. And trace the invocation info.
+
+`invoke [-f <filter-expretion>] [-t] <invoke-expretion>`
+
+ invoke-expretion              like package.ClassName.method(param1,param2) to invoke static method, or method(param1,param2) to invoke method of target object.
+ -f <filter-expretion>         set <filter-expretion> to filter the invocation output you dont care.
+ -t                            to trace the invocation.
+
+> just invoke, not trace
+
+![attach](http://m.p312.56.com/photo2video/upImg/d1/43/84/xl-95903708_501a28382528f769.jpg)
+
+> invoke and trace
+
+![attach](http://b.p309.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_501a308d7fdb5885.jpg)
+
 ## trace
+
+Wait and trace a invocation.
