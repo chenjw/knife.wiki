@@ -1,0 +1,9 @@
+1. Remote attach.
+
+2. Use standalone classloader to finilize objects holding by agent when exist.
+
+3. Implement of 'trace' command.
+
+4. Find and resolve dead lock.
+
+5. Implement of 'new' command.
