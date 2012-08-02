@@ -16,6 +16,9 @@ Features btrace not support:
 4. Can invoke and trace any method of an object.
 5. Can find any reference to an object.
 
+## Download
+
+https://github.com/chenjw/knife/downloads
 
 ## How to start?
 1. download knife-XXX.tar.gz
