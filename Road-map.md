@@ -1,6 +1,6 @@
 1. Remote attach.
 
-2. Use standalone classloader to finilize objects holding by agent when exist.
+2. Use standalone classloader to finilize classes and objects holding by agent when exist.
 
 3. Implement of 'trace' command.
 
