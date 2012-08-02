@@ -1,3 +1,5 @@
+## Summary
+
 Knife is a diagnostic tool like [Btrace](http://kenai.com/projects/btrace/). And provides many features btrace not support.
 
 Similarities with btrace:
@@ -14,8 +16,6 @@ Features btrace not support:
 4. Can invoke and trace any method of an object.
 5. Can find any reference to an object.
 
-
-***
 
 ## How to start?
 1. download knife-XXX.tar.gz
