@@ -1,6 +1,6 @@
 ## Summary
 
-Knife is a diagnostic tool like [Btrace](http://kenai.com/projects/btrace/). And provides many features btrace not support.
+Knife is a java runtime diagnostic tool like [Btrace](http://kenai.com/projects/btrace/). And provides many features btrace not support.
 
 Similarities with btrace:
 
