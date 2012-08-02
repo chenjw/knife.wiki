@@ -158,6 +158,8 @@ Not support yet.
 
 ## ref
 
+Find objects who hold the reference of target object in the heap.
+
 `ref <object-id>`
 
  **object-id**                     
