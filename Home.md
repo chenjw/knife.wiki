@@ -29,7 +29,7 @@ https://github.com/chenjw/knife/downloads
 
 Choose the jvm and attach.
 
-![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012aff83dee0797.jpg)
+![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_5012aff83dee0797.jpg)
 
 
 ## find
@@ -44,12 +44,12 @@ find-expretion : className or the object id.
 
 > find classes whose name like '%Service%'
 
-![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012affac0374289.jpg)
+![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_5012affac0374289.jpg)
 
 > find instances of class 'com.chenjw.knife.server.test.impl.ApplyServiceImpl' in the heap.
 > can also short for 'find 15' , '15' means the index of the last find result.
 
-![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012aff916943541.jpg)
+![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_5012aff916943541.jpg)
 
 ## cd
 
@@ -61,7 +61,7 @@ Anywhere an object appears with a mark '@num' (maybe the result of 'find', or th
 
 > Into the instance of class 'com.chenjw.knife.server.test.impl.ApplyServiceImpl'
 
-![attach](http://c.p312.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012b6854c961217.jpg)
+![attach](http://c.p312.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_5012b6854c961217.jpg)
 
 
 ## ls
@@ -76,11 +76,11 @@ This command is used to list the fields of the target object, or to list the met
 
 > list fields of target object. Include both static and instance fields
 
-![attach](http://i.p311.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012b89e5079d859.jpg)
+![attach](http://i.p311.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_5012b89e5079d859.jpg)
 
 > list methods of target object. Include both static and instance methods.
 
-![attach](http://i.p311.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012b89d1afdd662.jpg)
+![attach](http://i.p311.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_5012b89d1afdd662.jpg)
 
 ## set
 
@@ -90,11 +90,11 @@ Change field value.
 
 > Change the field value by json expretion.
 
-![attach](http://f.p309.56.com/photo2video/upImg/d1/43/84/xl-95903708_501a1d4c87e96510.jpg)
+![attach](http://f.p309.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_501a1d4c87e96510.jpg)
 
 > Change the field value to an exist object.
 
-![attach](http://f.p309.56.com/photo2video/upImg/d1/43/84/xl-95903708_501a1d4d5a84e282.jpg)
+![attach](http://f.p309.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_501a1d4d5a84e282.jpg)
 
 
 ## invoke
@@ -109,7 +109,7 @@ This command is used to invoke a method. And trace the invocation info.
 
 > just invoke, not trace
 
-![attach](http://m.p312.56.com/photo2video/upImg/d1/43/84/xl-95903708_501a28382528f769.jpg)
+![attach](http://m.p312.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_501a28382528f769.jpg)
 
 > invoke and trace
 
