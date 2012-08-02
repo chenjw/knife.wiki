@@ -41,6 +41,7 @@ And can also find instances of a class in the heap by the class name.
 `find <find-expretion>`
 
  **find-expretion** 
+
 className or the object id.
 
 > find classes whose name like '%Service%'
@@ -71,12 +72,17 @@ This command is used to list the fields of the target object, or to list the met
 
 `ls [-f] [-m] [<classname>]`
 
- **classname**                     
+ **classname**    
+                 
 Set <classname> to find static fields or methods , if <classname> not set , will apply to target object.
- **-f**                            
-List fields of target object/class, including static , instance fields, and the fields defined in superclass
- **-m**                            
-List methods of target object/class, including static , instance methods, and the methods defined in superclass
+
+ **-f**       
+                     
+List fields of target object/class, including static , instance fields, and the fields defined in superclass.
+ 
+ **-m**        
+                    
+List methods of target object/class, including static , instance methods, and the methods defined in superclass.
 
 > list fields of target object. Include both static and instance fields
 
@@ -91,6 +97,19 @@ List methods of target object/class, including static , instance methods, and th
 Change field value.
 
 `set [-s] <fieldname> <new-value>`
+
+ **fieldname**
+
+Input 'package.TestClass.field1' means static field or 'field1' means both static and no-static field of target object.
+
+ **new-value**                     
+
+An expretion which will transfer to object by json tool, or '@1' means direct the object by id.
+
+ **-s**
+
+Force set to static field, to avoid misunderstanding
+
 
 > Change the field value by json expretion.
 
@@ -108,10 +127,15 @@ This command is used to invoke a method. And trace the invocation info.
 `invoke [-f <filter-expretion>] [-t] <invoke-expretion>`
 
  **invoke-expretion**
+
 Input 'package.ClassName.method(param1,param2)' to invoke static method, or 'method(param1,param2)' to invoke the method of target object. The params support json format.
+
  **-f <filter-expretion>**         
+
 Set <filter-expretion> to filter the invocation output you dont care.
+
  **-t**                            
+
 Is need trace the invocation.
 
 > just invoke, not trace
