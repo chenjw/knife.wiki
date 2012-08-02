@@ -4,6 +4,6 @@
 
 3. Implement of 'trace' command.
 
-4. Find and resolve dead lock.
+4. Implement of 'lock' command. Find and resolve dead lock.
 
 5. Implement of 'new' command.
