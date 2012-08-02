@@ -40,7 +40,8 @@ And can also find instances of a class in the heap by the class name.
 
 `find <find-expretion>`
 
-find-expretion : className or the object id.
+ **find-expretion** 
+className or the object id.
 
 > find classes whose name like '%Service%'
 
@@ -70,9 +71,12 @@ This command is used to list the fields of the target object, or to list the met
 
 `ls [-f] [-m] [<classname>]`
 
- classname                     set <classname> to find static fields or methods , if <classname> not set , will apply to target object.
- -f                            list fields of target object/class, including static , no-static fields, and the fields defined in superclass
- -m                            list methods of target object/class, including static , no-static methods, and the methods defined in superclass
+ **classname**                     
+Set <classname> to find static fields or methods , if <classname> not set , will apply to target object.
+ **-f**                            
+List fields of target object/class, including static , instance fields, and the fields defined in superclass
+ **-m**                            
+List methods of target object/class, including static , instance methods, and the methods defined in superclass
 
 > list fields of target object. Include both static and instance fields
 
@@ -103,9 +107,12 @@ This command is used to invoke a method. And trace the invocation info.
 
 `invoke [-f <filter-expretion>] [-t] <invoke-expretion>`
 
- invoke-expretion              like package.ClassName.method(param1,param2) to invoke static method, or method(param1,param2) to invoke method of target object.
- -f <filter-expretion>         set <filter-expretion> to filter the invocation output you dont care.
- -t                            to trace the invocation.
+ **invoke-expretion**
+Input 'package.ClassName.method(param1,param2)' to invoke static method, or 'method(param1,param2)' to invoke the method of target object. The params support json format.
+ **-f <filter-expretion>**         
+Set <filter-expretion> to filter the invocation output you dont care.
+ **-t**                            
+Is need trace the invocation.
 
 > just invoke, not trace
 
@@ -114,6 +121,10 @@ This command is used to invoke a method. And trace the invocation info.
 > invoke and trace
 
 ![attach](http://b.p309.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_501a308d7fdb5885.jpg)
+
+> invoke and trace and filter the invocation name.
+
+![attach](http://d.p311.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_501a31b9950c5211.jpg)
 
 ## trace
 
