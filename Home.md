@@ -153,3 +153,17 @@ Is need trace the invocation.
 ## trace
 
 Wait and trace a invocation.
+
+Not support yet.
+
+## ref
+
+`ref <object-id>`
+
+ **object-id**                     
+
+A num as the object id.
+
+> find the references to an object by object id.
+
+![attach](http://e.p310.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_501a353a68ccb107.jpg)
