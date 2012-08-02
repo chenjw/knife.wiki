@@ -27,9 +27,10 @@ https://github.com/chenjw/knife/downloads
 
 ## attach to local jvm
 
+Choose the jvm and attach.
+
 ![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012aff83dee0797.jpg)
 
-Choose the jvm.
 
 ## find
 
@@ -41,17 +42,14 @@ And can also find instances of a class in the heap by the class name.
 
 find-expretion : className or the object id.
 
+> find classes whose name like '%Service%'
+
 ![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012affac0374289.jpg)
 
-`find com.chenjw.knife.server.test.impl.ApplyServiceImpl`
-
-the same as
-
-`find 15`
+> find instances of class 'com.chenjw.knife.server.test.impl.ApplyServiceImpl' in the heap.
+> can also short for 'find 15' , '15' means the index of the last find result.
 
 ![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012aff916943541.jpg)
-
-Find instances of class 'com.chenjw.knife.server.test.impl.ApplyServiceImpl' in the heap.
 
 ## cd
 
@@ -61,17 +59,14 @@ Anywhere an object appears with a mark '@num' (maybe the result of 'find', or th
 
 `cd <object-id>`
 
+> Into the instance of class 'com.chenjw.knife.server.test.impl.ApplyServiceImpl'
+
 ![attach](http://c.p312.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012b6854c961217.jpg)
 
-Into the instance of class 'com.chenjw.knife.server.test.impl.ApplyServiceImpl'
 
 ## ls
 
 This command is used to list the fields of the target object, or to list the methods of the target object.
-
-Both static and no-static fields will be list. 
-
-Both static and no-static methods will be list.  
 
 `ls [-f] [-m] [<classname>]`
 
@@ -79,16 +74,13 @@ Both static and no-static methods will be list.
  -f                            list fields of target object/class, including static , no-static fields, and the fields defined in superclass
  -m                            list methods of target object/class, including static , no-static methods, and the methods defined in superclass
 
-`ls -f`
+> list fields of target object. Include both static and instance fields
 
 ![attach](http://i.p311.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012b89e5079d859.jpg)
 
- 
-`ls -m`
+> list methods of target object. Include both static and instance methods.
 
 ![attach](http://i.p311.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012b89d1afdd662.jpg)
-
-List methods of target object.
 
 ## set
 
@@ -96,14 +88,13 @@ Change field value.
 
 `set [-s] <fieldname> <new-value>`
 
+> Change the field value by json expretion.
+
 ![attach](http://f.p309.56.com/photo2video/upImg/d1/43/84/xl-95903708_501a1d4c87e96510.jpg)
 
-Change the field value.
+> Change the field value to an exist object.
 
 ![attach](http://f.p309.56.com/photo2video/upImg/d1/43/84/xl-95903708_501a1d4d5a84e282.jpg)
-
-Change the field value to an exist object.
-
 
 
 ## invoke
