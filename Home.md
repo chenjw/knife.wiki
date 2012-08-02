@@ -33,16 +33,15 @@ Choose the jvm.
 
 ## find
 
-
 This command is used to find loaded classes in jvm.
 
 And can also find instances of a class in the heap by the class name.
 
-`find Service`
+`find <find-expretion>`
+
+find-expretion : className or the object id.
 
 ![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012affac0374289.jpg)
-
-Find loaded classes like 'Service'
 
 `find com.chenjw.knife.server.test.impl.ApplyServiceImpl`
 
@@ -60,7 +59,7 @@ Mark an object as the target object. Some commands like 'invoke' and 'ls' will a
 
 Anywhere an object appears with a mark '@num' (maybe the result of 'find', or the param of 'invoke'), it can be mark as the target object using the command 'cd'.
 
-`find 0`
+`cd <object-id>`
 
 ![attach](http://c.p312.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012b6854c961217.jpg)
 
@@ -74,12 +73,17 @@ Both static and no-static fields will be list.
 
 Both static and no-static methods will be list.  
 
+`ls [-f] [-m] [<classname>]`
+
+ classname                     set <classname> to find static fields or methods , if <classname> not set , will apply to target object.
+ -f                            list fields of target object/class, including static , no-static fields, and the fields defined in superclass
+ -m                            list methods of target object/class, including static , no-static methods, and the methods defined in superclass
+
 `ls -f`
 
 ![attach](http://i.p311.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012b89e5079d859.jpg)
 
-List fields of target object.
-> 
+ 
 `ls -m`
 
 ![attach](http://i.p311.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012b89d1afdd662.jpg)
@@ -105,4 +109,3 @@ Change the field value to an exist object.
 ## invoke
 
 ## trace
-
