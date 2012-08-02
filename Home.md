@@ -1,4 +1,4 @@
-## Summary
+# Summary
 
 Knife is a java runtime diagnostic tool like [Btrace](http://kenai.com/projects/btrace/). And provides many features btrace not support.
 
@@ -20,12 +20,12 @@ Features btrace not support:
 
 https://github.com/chenjw/knife/downloads
 
-## How to start?
+# How to start?
 1. download knife-XXX.tar.gz
 2. tar -zxvf knife-XXX.tar.gz
 3. sh knife.sh
 
-## attach to local jvm
+# Attach to local jvm
 
 ![attach](http://e.p309.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_501a40dbc0679965.jpg)
 
@@ -33,6 +33,7 @@ Choose the jvm and attach.
 
 ![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/orgin_xl-95903708_5012aff83dee0797.jpg)
 
+# Commands
 
 ## find
 
