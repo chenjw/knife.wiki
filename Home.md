@@ -10,7 +10,7 @@ Features btrace not support:
 
 1. A command line interactive form. Without having to write the scripts.
 2. Can find any object in the heap. 
-3. Can view any fields in an object. And change the value.
+3. Can view any fields in an object. And change the field values.
 4. Can invoke and trace any method of an object.
 5. Can find any reference to an object.
 
