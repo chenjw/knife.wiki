@@ -16,5 +16,4 @@ Features btrace not support:
 
 
 ***
-> https://github.com/chenjw/knife/wiki/User-Guide
-
+[User Guide](https://github.com/chenjw/knife/wiki/User-Guide)
