@@ -25,7 +25,7 @@ https://github.com/chenjw/knife/downloads
 2. tar -zxvf knife-XXX.tar.gz
 3. sh knife.sh
 
-## Attach to local jvm
+## attach to local jvm
 
 ![attach](http://m.p310.56.com/photo2video/upImg/d1/43/84/xl-95903708_5012aff83dee0797.jpg)
 
@@ -86,6 +86,23 @@ List fields of target object.
 
 List methods of target object.
 
-### list
+## set
 
-### invoke
+Change field value.
+
+`set [-s] <fieldname> <new-value>`
+
+![attach](http://f.p309.56.com/photo2video/upImg/d1/43/84/xl-95903708_501a1d4c87e96510.jpg)
+
+Change the field value.
+
+![attach](http://f.p309.56.com/photo2video/upImg/d1/43/84/xl-95903708_501a1d4d5a84e282.jpg)
+
+Change the field value to an exist object.
+
+
+
+## invoke
+
+## trace
+
