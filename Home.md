@@ -45,7 +45,7 @@ And can also find instances of a class in the heap by the class name.
 
  **find-expretion** 
 
-className or the object id.
+className or class index.
 
 > find classes whose name like '%Service%'
 
