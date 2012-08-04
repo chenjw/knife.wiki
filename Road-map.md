@@ -6,6 +6,6 @@
 
 4. Implement of 'lock' command. Find and resolve dead lock.
 
-5. Implement of 'new' command.
+5. Implement of 'new' command.                                      done
 
 6. Implement of 'tread' command.
