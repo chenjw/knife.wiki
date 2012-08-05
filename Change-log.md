@@ -1,3 +1,9 @@
+## 0.4.7
+
+Add 'new' command.
+
+Use standalone classloader. release loaded agent classes when close.
+
 ## 0.4.0
 
 Add 'ref' command.
