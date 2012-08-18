@@ -4,7 +4,7 @@ todo
 
 4. Implement of 'lock' command. Find and resolve dead lock.
 
-6. Implement of 'tread' command.
+6. Implement of 'thread' command.
 
 7. set final field
 
