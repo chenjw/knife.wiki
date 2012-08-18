@@ -139,7 +139,7 @@ Set <filter-expretion> to filter the invocation output you dont care.
 
  **-t**                            
 
-Is need trace the invocation.
+Is need output the method trace of the invocation.
 
 > just invoke, not trace
 
@@ -155,9 +155,25 @@ Is need trace the invocation.
 
 ## trace
 
-Wait and trace a invocation.
+This command is used to wait and trace an invocation in the jvm.
 
-Not support yet.
+`trace [-f <filter-expretion>] [-n <trace-num>] [-t] <trace-expretion>`
+
+ **trace-expretion**
+
+Input 'package.ClassName.method' to trace static method, or 'method' to trace the method of target object.
+
+ **-f <filter-expretion>**         
+
+Set <filter-expretion> to filter the invocation output you dont care.
+
+ **-t**                            
+
+Is need output the method trace of the invocation.
+
+ **-n <trace-num>**                            
+
+Trace times.
 
 ## ref
 
