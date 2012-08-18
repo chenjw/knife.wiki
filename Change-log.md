@@ -1,3 +1,7 @@
+## 0.5.0
+
+Add 'trace' command.
+
 ## 0.4.7
 
 Add 'new' command.
