@@ -2,6 +2,8 @@
 
 Knife is a command-line java runtime diagnostic tool like [Btrace](http://kenai.com/projects/btrace/). And provides many features btrace not support.
 
+# Features
+
 Similarities with btrace:
 
 1. Support runtime attach to the jvm.
