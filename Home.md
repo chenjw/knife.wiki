@@ -33,7 +33,7 @@ https://sourceforge.net/projects/knife-download/files/
 
 ![连接到本地运行的Jvm或远程的Jvm](https://raw.githubusercontent.com/chenjw/knife/master/doc/source/pages/images/attach.png)
 
-连接到本地运行的Jvm或远程的Jvm
+连接到本地运行的Jvm或[远程Jvm](https://github.com/chenjw/knife/wiki/%E8%BF%9C%E7%A8%8Battach)
 
 ![连接成功](https://raw.githubusercontent.com/chenjw/knife/master/doc/source/pages/images/connected.jpg)
 
