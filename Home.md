@@ -31,11 +31,11 @@ https://sourceforge.net/projects/knife-download/files/
 
 ## 本地attach和远程attach
 
-![连接到本地运行的Jvm或远程的Jvm](attach.png)
+![连接到本地运行的Jvm或远程的Jvm](https://raw.githubusercontent.com/chenjw/knife/master/doc/source/pages/images/attach.png)
 
 连接到本地运行的Jvm或远程的Jvm
 
-![连接成功](connected.jpg)
+![连接成功](https://raw.githubusercontent.com/chenjw/knife/master/doc/source/pages/images/connected.jpg)
 
 # 已实现的命令
 
@@ -58,7 +58,7 @@ find <find-expretion>
 > 在堆内存中查找类 'com.chenjw.knife.server.test.impl.ApplyServiceImpl' 的实例.
 > 也可以直接使用 'find 15' , '15' 表示上一次查找结果中类的序号.
 
-![查找之前返回结果中序号为 '15' 也就是类 'com.chenjw.knife.server.test.impl.ApplyServiceImpl' 的所有实例](find_target_service.jpg)
+![查找之前返回结果中序号为 '15' 也就是类 'com.chenjw.knife.server.test.impl.ApplyServiceImpl' 的所有实例](https://raw.githubusercontent.com/chenjw/knife/master/doc/source/pages/images/find_target_service.jpg)
 
 ## cd
 
@@ -156,15 +156,15 @@ invoke [-f <filter-expretion>] [-t] <invoke-expretion>
 
 > 不跟踪方法内部调用的情况
 
-![invoke](invoke.jpg)
+![invoke](https://raw.githubusercontent.com/chenjw/knife/master/doc/source/pages/images/invoke.jpg)
 
 > 跟踪方法内部调用的情况
 
-![invoke -t](invoke_t.jpg)
+![invoke -t](https://raw.githubusercontent.com/chenjw/knife/master/doc/source/pages/images/invoke_t.jpg)
 
 > 跟踪方法内部调用，并只显示符合过滤条件的调用
 
-![invole -t -f](invoke_f_t.jpg)
+![invole -t -f](https://raw.githubusercontent.com/chenjw/knife/master/doc/source/pages/images/invoke_f_t.jpg)
 
 ## trace
 
@@ -204,7 +204,7 @@ ref [-r] <object-id>
 
 > 列出引用到指定对象的所有对象.
 
-![列出引用到指定对象的所有对象](ref.jpg)
+![列出引用到指定对象的所有对象](https://raw.githubusercontent.com/chenjw/knife/master/doc/source/pages/images/ref.jpg)
 
  <h3>-r</h3>
 
