@@ -1,4 +1,4 @@
-Home                {#mainpage}
+Home
 ========
 
 # 简介
@@ -72,8 +72,9 @@ cd <object-id>
 
 > Into the instance of class 'com.chenjw.knife.server.test.impl.ApplyServiceImpl'
 
-![cd](cd.jpg)
+****
 
+![cd](https://raw.githubusercontent.com/chenjw/knife/master/doc/source/pages/images/cd.jpg)
 
 ## ls
 
