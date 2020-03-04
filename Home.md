@@ -53,7 +53,7 @@ find <find-expretion>
 
 > 查找名字中包含符合 'Service' 的类，如果匹配结果有多个类，会把这些类遍历出来，如果匹配结果只有一个类，会显示这个类的所有实例。
 
-![查找名字中包含符合 'Service' 的类](find_service.jpg)
+![查找名字中包含符合 'Service' 的类](https://raw.githubusercontent.com/chenjw/knife/master/doc/source/pages/images/find_service.jpg)
 
 > 在堆内存中查找类 'com.chenjw.knife.server.test.impl.ApplyServiceImpl' 的实例.
 > 也可以直接使用 'find 15' , '15' 表示上一次查找结果中类的序号.
@@ -92,13 +92,13 @@ ls [-f] [-m] [<classname>]
                      
 列出“目标对象”或“目标类”的所有静态或非静态属性值，包含了在父类中定义的属性。
 
-![ls -f](ls_f.jpg)
+![ls -f](https://raw.githubusercontent.com/chenjw/knife/master/doc/source/pages/images/ls_f.jpg)
 
  <h3>-m</h3>     
                     
 列出“目标对象”或“目标类”的所有静态或非静态方法，包含了在父类中定义的方法。
 
-![ls -m](ls_m.jpg)
+![ls -m](https://raw.githubusercontent.com/chenjw/knife/master/doc/source/pages/images/ls_m.jpg)
 
  <h3>-c</h3>     
                     
@@ -127,11 +127,11 @@ set [-s] <fieldname> <new-value>
 
 > 通过json表达式的方式设置属性值。
 
-![通过json表达式的方式设置属性值](set.jpg)
+![通过json表达式的方式设置属性值](https://raw.githubusercontent.com/chenjw/knife/master/doc/source/pages/images/set.jpg)
 
 > 使用对象id的方式设置属性值。
 
-![使用对象id的方式设置属性值](set_by_object_id.jpg)
+![使用对象id的方式设置属性值](https://raw.githubusercontent.com/chenjw/knife/master/doc/source/pages/images/set_by_object_id.jpg)
 
 
 ## invoke
